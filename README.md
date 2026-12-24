@@ -81,11 +81,11 @@ const profile = {
 
 | 仓库 | 在做什么 |
 | :--- | :--- |
-| [**voidborn**](https://github.com/HLY-0601/voidborn) | 枯昼 · 光遇粉丝站：复刻先祖 / 四季 / 衣柜图鉴 / 花费计算，加先祖树、乐谱、蜡烛计算器，纯静态托管、进度存本机 |
+| [**虚空之子 Voidborn**](https://github.com/HLY-0601/voidborn) | 枯昼 · 光遇粉丝站：复刻先祖 / 四季 / 衣柜图鉴 / 花费计算，加先祖树、乐谱、蜡烛计算器，纯静态托管、进度存本机 |
 | [**Cendre · 灰烬**](https://cendre-0714.github.io/myweb-liquid-glass/) | Voidborn 液态玻璃门户：今日任务 / 大蜡烛与 Voidborn 同源实时同步，十二模块一键直达，iOS 弹簧物理动效，20 组渐变配色可切换（[仓库](https://github.com/Cendre-0714/myweb-liquid-glass)） |
-| [**sky-radar**](https://github.com/HLY-0601/sky-radar) | 光遇数据雷达：直接读客户端数据表，看新物品 / 赛季 / 活动 / 版本和原始 UI 图标，APK 解包 + 静态站 |
-| [**sable**](https://github.com/HLY-0601/sable) | Sable · 安静的对话空间：落地页 + 基于 DeepSeek 的聊天界面 |
-| [**mnemo-sonnet-agent**](https://github.com/HLY-0601/mnemo-sonnet-agent) | 记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环 |
+| [**天空雷达 Sky Radar**](https://github.com/HLY-0601/sky-radar) | 光遇数据雷达：直接读客户端数据表，看新物品 / 赛季 / 活动 / 版本和原始 UI 图标，APK 解包 + 静态站 |
+| [**黑色 Sable**](https://github.com/HLY-0601/sable) | Sable · 安静的对话空间：落地页 + 基于 DeepSeek 的聊天界面 |
+| [**mnemo-十四行诗-代理**](https://github.com/HLY-0601/mnemo-sonnet-agent) | 记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环 |
 | [**HLY-0601.github.io**](https://github.com/HLY-0601/HLY-0601.github.io) | Sable 站点（用户主页版） |
 
 ## GitHub 数据
