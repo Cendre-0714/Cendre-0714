@@ -1,15 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B0B3F,50:6D28D9,100:FF2E88&text=CENDRE%20%7C%20Cendre-0714&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Sky%20Data%20-%20Reverse%20Engineering%20-%20Static%20Web&descSize=17&descAlignY=58&descColor=FFD1E6" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F1F2E,50:3A617E,100:A3BED0&text=CENDRE%20%7C%20Cendre-0714&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Sky%20Data%20-%20Reverse%20Engineering%20-%20Static%20Web&descSize=17&descAlignY=58&descColor=EDF3F7" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FF2E88&center=true&vCenter=true&width=680&height=52&lines=Dig%20Sky%20data%20tables%20out%3BUnpack%20Data%20Usable%20Site%3Bnumpy-only%20model%20that%20evolves" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=5B84A0&center=true&vCenter=true&width=680&height=52&lines=Dig%20Sky%20data%20tables%20out%3BUnpack%20Data%20Usable%20Site%3Bnumpy-only%20model%20that%20evolves" alt="typing" />
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Cendre-0714&style=flat-square&color=FF2E88&label=Profile+Views)](https://github.com/Cendre-0714)
-[![Followers](https://img.shields.io/github/followers/Cendre-0714?style=flat-square&logo=github&labelColor=FCE7F3&color=FF2E88&label=FOLLOWERS)](https://github.com/Cendre-0714)
-[![Repos](https://img.shields.io/badge/REPOS-6-7C3AED?style=flat-square&labelColor=EDE9FE)](https://github.com/Cendre-0714?tab=repositories)
-[![SKY](https://img.shields.io/badge/SKY-Data%20Tools-FF2E88?style=flat-square&labelColor=2B0B3F)](https://github.com/Cendre-0714?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=Cendre-0714&style=flat-square&color=3A617E&label=Profile+Views)](https://github.com/Cendre-0714)
+[![Followers](https://img.shields.io/github/followers/Cendre-0714?style=flat-square&logo=github&labelColor=0F1F2E&color=3A617E&label=FOLLOWERS)](https://github.com/Cendre-0714)
+[![Repos](https://img.shields.io/badge/REPOS-3A617E?style=flat-square&labelColor=0F1F2E)](https://github.com/Cendre-0714?tab=repositories)
+[![SKY](https://img.shields.io/badge/SKY-Data%20Tools-3A617E?style=flat-square&labelColor=0F1F2E)](https://github.com/Cendre-0714?tab=repositories)
 
 </div>
 
@@ -38,42 +38,42 @@ const profile = {
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-DBEAFE?style=for-the-badge&logo=typescript&logoColor=1D4ED8)
-![JavaScript](https://img.shields.io/badge/JavaScript-FEF3C7?style=for-the-badge&logo=javascript&logoColor=92400E)
-![Python](https://img.shields.io/badge/Python-EDE9FE?style=for-the-badge&logo=python&logoColor=4C1D95)
-![Java](https://img.shields.io/badge/Java-FEE2E2?style=for-the-badge&logo=openjdk&logoColor=991B1B)
-![NumPy](https://img.shields.io/badge/NumPy-CFFAFE?style=for-the-badge&logo=numpy&logoColor=0E7490)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F1F2E?style=for-the-badge&logo=typescript&logoColor=A3BED0)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F1F2E?style=for-the-badge&logo=javascript&logoColor=A3BED0)
+![Python](https://img.shields.io/badge/Python-0F1F2E?style=for-the-badge&logo=python&logoColor=A3BED0)
+![Java](https://img.shields.io/badge/Java-0F1F2E?style=for-the-badge&logo=openjdk&logoColor=A3BED0)
+![NumPy](https://img.shields.io/badge/NumPy-0F1F2E?style=for-the-badge&logo=numpy&logoColor=A3BED0)
 
 **Reverse & Data**
 
-![apktool](https://img.shields.io/badge/apktool-FCE7F3?style=for-the-badge&logo=android&logoColor=9D174D)
-![jadx](https://img.shields.io/badge/jadx-EDE9FE?style=for-the-badge&logo=java&logoColor=5B21B6)
-![Frida](https://img.shields.io/badge/Frida-FFE4E6?style=for-the-badge&logo=frida&logoColor=BE123C)
-![mitmproxy](https://img.shields.io/badge/mitmproxy-DCFCE7?style=for-the-badge&logo=mitmproxy&logoColor=166534)
-![YAML](https://img.shields.io/badge/YAML-FEF9C3?style=for-the-badge&logo=yaml&logoColor=854D0E)
+![apktool](https://img.shields.io/badge/apktool-0F1F2E?style=for-the-badge&logo=android&logoColor=A3BED0)
+![jadx](https://img.shields.io/badge/jadx-0F1F2E?style=for-the-badge&logo=java&logoColor=A3BED0)
+![Frida](https://img.shields.io/badge/Frida-0F1F2E?style=for-the-badge&logo=frida&logoColor=A3BED0)
+![mitmproxy](https://img.shields.io/badge/mitmproxy-0F1F2E?style=for-the-badge&logo=mitmproxy&logoColor=A3BED0)
+![YAML](https://img.shields.io/badge/YAML-0F1F2E?style=for-the-badge&logo=yaml&logoColor=A3BED0)
 
 **Frontend**
 
-![Next.js](https://img.shields.io/badge/Next.js-F3E8FF?style=for-the-badge&logo=next.js&logoColor=5B21B6)
-![React](https://img.shields.io/badge/React-CFFAFE?style=for-the-badge&logo=react&logoColor=0E7490)
-![Tailwind](https://img.shields.io/badge/Tailwind-FCE7F3?style=for-the-badge&logo=tailwind-css&logoColor=9D174D)
-![Vite](https://img.shields.io/badge/Vite-EDE9FE?style=for-the-badge&logo=vite&logoColor=5B21B6)
+![Next.js](https://img.shields.io/badge/Next.js-0F1F2E?style=for-the-badge&logo=next.js&logoColor=A3BED0)
+![React](https://img.shields.io/badge/React-0F1F2E?style=for-the-badge&logo=react&logoColor=A3BED0)
+![Tailwind](https://img.shields.io/badge/Tailwind-0F1F2E?style=for-the-badge&logo=tailwind-css&logoColor=A3BED0)
+![Vite](https://img.shields.io/badge/Vite-0F1F2E?style=for-the-badge&logo=vite&logoColor=A3BED0)
 
 **Backend & Infra**
 
-![DeepSeek](https://img.shields.io/badge/DeepSeek-DCFCE7?style=for-the-badge&logo=openai&logoColor=166534)
-![Node.js](https://img.shields.io/badge/Node.js-D9F99D?style=for-the-badge&logo=node.js&logoColor=3F6212)
-![SQLite](https://img.shields.io/badge/SQLite-DBEAFE?style=for-the-badge&logo=sqlite&logoColor=1E40AF)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-F3E8FF?style=for-the-badge&logo=githubpages&logoColor=5B21B6)
-![Linux](https://img.shields.io/badge/Linux-FEF9C3?style=for-the-badge&logo=linux&logoColor=713F12)
-![Git](https://img.shields.io/badge/Git-FCE7F3?style=for-the-badge&logo=git&logoColor=9D174D)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-0F1F2E?style=for-the-badge&logo=openai&logoColor=A3BED0)
+![Node.js](https://img.shields.io/badge/Node.js-0F1F2E?style=for-the-badge&logo=node.js&logoColor=A3BED0)
+![SQLite](https://img.shields.io/badge/SQLite-0F1F2E?style=for-the-badge&logo=sqlite&logoColor=A3BED0)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-0F1F2E?style=for-the-badge&logo=githubpages&logoColor=A3BED0)
+![Linux](https://img.shields.io/badge/Linux-0F1F2E?style=for-the-badge&logo=linux&logoColor=A3BED0)
+![Git](https://img.shields.io/badge/Git-0F1F2E?style=for-the-badge&logo=git&logoColor=A3BED0)
 
 **Creative & AI**
 
-![Godot](https://img.shields.io/badge/Godot-CFFAFE?style=for-the-badge&logo=godotengine&logoColor=0E7490)
-![Figma](https://img.shields.io/badge/Figma-F3E8FF?style=for-the-badge&logo=figma&logoColor=6B21A8)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-FCE7F3?style=for-the-badge&logo=comfyui&logoColor=9D174D)
-![LLM](https://img.shields.io/badge/LLM%20Agent-EDE9FE?style=for-the-badge&logo=openai&logoColor=4C1D95)
+![Godot](https://img.shields.io/badge/Godot-0F1F2E?style=for-the-badge&logo=godotengine&logoColor=A3BED0)
+![Figma](https://img.shields.io/badge/Figma-0F1F2E?style=for-the-badge&logo=figma&logoColor=A3BED0)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-0F1F2E?style=for-the-badge&logo=comfyui&logoColor=A3BED0)
+![LLM](https://img.shields.io/badge/LLM%20Agent-0F1F2E?style=for-the-badge&logo=openai&logoColor=A3BED0)
 
 </div>
 
@@ -92,16 +92,16 @@ const profile = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cendre-0714&show_icons=true&theme=radical&hide_border=true&bg_color=2B0B3F&title_color=FF2E88&icon_color=FF2E88&text_color=E9D5FF" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cendre-0714&layout=compact&theme=radical&hide_border=true&bg_color=2B0B3F&title_color=FF2E88&text_color=E9D5FF" alt="languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cendre-0714&show_icons=true&hide_border=true&bg_color=0F1F2E&title_color=A3BED0&icon_color=A3BED0&text_color=EDF3F7" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cendre-0714&layout=compact&hide_border=true&bg_color=0F1F2E&title_color=A3BED0&text_color=EDF3F7" alt="languages" />
 
 <br/>
 
-<img height="165" src="https://streak-stats.demolab.com?user=Cendre-0714&theme=radical&hide_border=true&background=2B0B3F&ring=FF2E88&fire=FF2E88&currStreakLabel=FFD1E6" alt="streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=Cendre-0714&hide_border=true&background=0F1F2E&ring=A3BED0&fire=EDF3F7&currStreakLabel=A3BED0" alt="streak" />
 
 <br/>
 
-<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cendre-0714&bg_color=2B0B3F&color=FF2E88&line=7C3AED&point=FFD1E6&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=6D28D9&radius=16" alt="activity" />
+<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cendre-0714&bg_color=0F1F2E&color=A3BED0&line=EDF3F7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=3A617E&radius=16" alt="activity" />
 
 </div>
 
@@ -111,7 +111,7 @@ const profile = {
 
 [![GitHub](https://img.shields.io/badge/GitHub-Cendre--0714-181717?style=for-the-badge&logo=github)](https://github.com/Cendre-0714)
 [![X](https://img.shields.io/badge/X-@shuqing9514-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shuqing9514)
-[![KAKUYOMU](https://img.shields.io/badge/KAKUYOMU-shuqing520-1E88E5?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=2B0B3F)](https://kakuyomu.jp/users/shuqing520)
+[![KAKUYOMU](https://img.shields.io/badge/KAKUYOMU-shuqing520-1E88E5?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0F1F2E)](https://kakuyomu.jp/users/shuqing520)
 
 <br/>
 
